@@ -3,8 +3,13 @@
 Personal portfolio website showcasing my experience as an AI/ML Engineer with 3+ years spanning Generative AI, LLM systems, applied machine learning, and real-time AI product engineering.
 
 🔗 **Live Site:** [enugantibhavitha-png.github.io](https://enugantibhavitha-png.github.io/)
-### 🔎 [FinSight](https://github.com/enugantibhavitha-png/finsight): Agentic RAG Analyst for SEC 10-K Filings · 
-[Live Demo] (https://finsight-bhavitha.vercel.app)
+## 🌟 Featured Projects
+
+### 🩺 [MedGuard](https://github.com/enugantibhavitha-png/medguard): PHI-Safe Clinical Chart Assistant · [Live Demo](https://medguard-z3c0.onrender.com/)
+Healthcare chart assistant that answers questions over de-identified synthetic EHR records with a cited source for every claim. Three-layer PHI de-identification (100% of 14,724 identifiers removed), input and output guardrails (0 leaks across 2,016 red-team attempts), break-glass re-identification, a hash-chained audit log, and an eval release gate in CI.
+`Python` `Presidio` `spaCy` `OpenAI` `FastAPI` `Gradio` `Docker` `Render` `GitHub Actions`
+
+### 🔎 [FinSight](https://github.com/enugantibhavitha-png/finsight): Agentic RAG Analyst for SEC 10-K Filings · [Live Demo](https://finsight-bhavitha.vercel.app)
 Tool-using AI agent that answers questions about Apple, Microsoft, and NVIDIA 10-K filings with a cited source for every claim. Prompt-injection guardrails, token/cost tracking, and an eval harness (hit rate, MRR, citation validity) gating CI.
 `TypeScript` `Next.js` `Vercel AI SDK` `OpenAI` `RAG` `GitHub Actions`
 
